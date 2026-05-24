@@ -1,0 +1,35 @@
+{
+  "themeName": "Default Theme",
+  "bellColor": "#FFFF00",
+  "iconAsset": null,
+  "customerServiceNumber": 1298,
+  "textColorSchemas": {
+    "primary": "#6E78F7",
+    "secondary": "#001E8C",
+    "tertiary": "#FFFFFF",
+    "focused": "#F80D7B",
+    "regular": "#1E1B18",
+    "highlighted": "#FF0000",
+    "light": "#898A8F",
+    "lightFocused": "#C832FF"
+  },
+  "iconColorSchemas": {
+    "primary": "#001E8C",
+    "secondary": "#6E78F7",
+    "tertiary": "#FFFFFF",
+    "focused": "#F80D7B",
+    "light": "#898A8F",
+    "promo": "#FFFF00",
+    "favorite": "#FFC107"
+  },
+  "containerColorSchemas": {
+    "primary": "#C832FF",
+    "secondary": "#F80D7B",
+    "appBackground": "#F5F5F5",
+    "focused": "#FFFFFF",
+    "regular": "#001E8C",
+    "light": "#5026ba",
+    "shadow": "#6E78F7",
+    "border": "#898A8F"
+  }
+}

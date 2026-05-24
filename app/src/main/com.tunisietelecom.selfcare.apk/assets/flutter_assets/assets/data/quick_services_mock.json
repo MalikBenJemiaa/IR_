@@ -1,0 +1,68 @@
+[
+  {
+    "id": "22",
+    "tag": "HOME",
+    "percentagePromo": "",
+    "promo": true
+  },
+  {
+    "id": "2",
+    "tag": "RECHARGE",
+    "percentagePromo": " ",
+    "promo": true
+  },
+  {
+    "id": "23",
+    "tag": "ROAMING",
+    "percentagePromo": " ",
+    "promo": true
+  },
+  {
+    "id": "9",
+    "tag": "BALANCE_TRACKING",
+    "percentagePromo": "New",
+    "promo": true
+  },
+  {
+    "id": "7",
+    "tag": "GOOD_PLANS",
+    "percentagePromo": "Nouveau",
+    "promo": true
+  },
+  {
+    "id": "1",
+    "tag": "INTERNET",
+    "percentagePromo": "Remise",
+    "promo": true
+  },
+  {
+    "id": "18",
+    "tag": "DIVERTISSEMENT",
+    "percentagePromo": " ",
+    "promo": true
+  },
+  {
+    "id": "6",
+    "tag": "MY_GIFTS",
+    "percentagePromo": "0",
+    "promo": true
+  },
+  {
+    "id": "17",
+    "tag": "HADRANET",
+    "percentagePromo": " ",
+    "promo": true
+  },
+  {
+    "id": "16",
+    "tag": "JAWEK_NET",
+    "percentagePromo": " ",
+    "promo": false
+  },
+  {
+    "id": "5",
+    "tag": "MY_PAYMENTS",
+    "percentagePromo": " ",
+    "promo": false
+  }
+]

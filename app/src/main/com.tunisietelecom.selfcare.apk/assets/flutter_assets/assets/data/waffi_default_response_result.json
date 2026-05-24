@@ -1,0 +1,56 @@
+{
+  "outCode": "120",
+  "outMessage": "master_eligible_subscribed",
+  "group": {
+    "fixeMaster": "72500094",
+    "mobileMaster": "92764789",
+    "members": [
+      {
+        "msisdn": "24865122",
+        "dataThreshold": "10",
+        "dataConsumption": "0"
+      },
+      {
+        "msisdn": "90057428",
+        "dataThreshold": "10",
+        "dataConsumption": "0"
+      },
+      {
+        "msisdn": "96488133",
+        "dataThreshold": "55",
+        "dataConsumption": "0"
+      },
+      {
+        "msisdn": "98268404",
+        "dataThreshold": "1",
+        "dataConsumption": "0"
+      }
+    ]
+  },
+  "balance": [
+    {
+      "id": 100,
+      "name": "Communication intra-groupe",
+      "type": "Voice",
+      "value": 70,
+      "unit": "Min",
+      "expiryDate": "2024-11-30"
+    },
+    {
+      "id": 200,
+      "name": "Communication extra-groupe",
+      "type": "Voice",
+      "value": 25,
+      "unit": "Min",
+      "expiryDate": "2024-11-30"
+    },
+    {
+      "id": 300,
+      "name": "Reste du forfait data inter-groupe",
+      "type": "Data",
+      "value": 0,
+      "unit": "Mo",
+      "expiryDate": "2024-04-30"
+    }
+  ]
+}

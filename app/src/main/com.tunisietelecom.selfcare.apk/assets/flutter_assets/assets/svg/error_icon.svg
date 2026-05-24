@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <rect id="Rectangle_6954" data-name="Rectangle 6954" width="50" height="50" rx="25" transform="translate(50) rotate(90)" fill="red"/>
+  <line x1="15" y1="15" x2="35" y2="35" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <line x1="15" y1="35" x2="35" y2="15" stroke="white" stroke-width="6" stroke-linecap="round"/>
+</svg>

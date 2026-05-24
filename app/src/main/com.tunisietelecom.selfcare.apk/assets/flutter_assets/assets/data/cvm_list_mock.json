@@ -1,0 +1,57 @@
+{
+  "code": "200",
+  "message": "Success",
+  "offerList": [
+    {
+      "description": "Special discount on data packages",
+      "arabicDescription": "خصم خاص على باقات البيانات",
+      "englishDescription": "Special discount on data packages",
+      "href": "https://example.com/offer/1",
+      "id": "offer-001",
+      "lifeCycleStatus": "Active",
+      "name": "Data Discount Offer",
+      "arabicName": "عرض خصم البيانات",
+      "englishName": "Data Discount Offer",
+      "promotionType": "Discount",
+      "validFor": {
+        "startDateTime": "2024-09-01T00:00:00Z",
+        "endDateTime": "2024-12-01T23:59:59Z"
+      },
+      "needActivation": true
+    },
+    {
+      "description": "Vous etes éligible à l offre 5 DT offertes suite recharge de 1dt ou plus. Rendez-vous à la rubrique Suivi solde pour le suivi.",
+      "arabicDescription": "خصم خاص على باقات البيانات",
+      "englishDescription": "Special discount on data packages",
+      "href": "https://example.com/offer/1",
+      "id": "offer-001",
+      "lifeCycleStatus": "Active",
+      "name": "Voice Discount Offer",
+      "arabicName": "عرض خصم البيانات",
+      "englishName": "Data Discount Offer",
+      "promotionType": "Discount",
+      "validFor": {
+        "startDateTime": "2024-09-01T00:00:00Z",
+        "endDateTime": "2024-12-01T23:59:59Z"
+      },
+      "needActivation": true
+    },
+    {
+      "description": "Vous etes éligible à l offre 30 minutes offertes suite recharge de 5dt ou plus. Rendez-vous à la rubrique Suivi solde pour le suivi.",
+      "arabicDescription": "وقت مكالمات إضافي للعملاء الجدد",
+      "englishDescription": "Bonus talk time for new customers",
+      "href": "https://example.com/offer/2",
+      "id": "offer-002",
+      "lifeCycleStatus": "Inactive",
+      "name": "Bonus voix 30 minutes suite recharge 5dt",
+      "arabicName": "مكافأة وقت المكالمات",
+      "englishName": "Talk Time Bonus",
+      "promotionType": "Bonus",
+      "validFor": {
+        "startDateTime": "2024-08-01T00:00:00Z",
+        "endDateTime": "2024-10-01T23:59:59Z"
+      },
+      "needActivation": false
+    }
+  ]
+}

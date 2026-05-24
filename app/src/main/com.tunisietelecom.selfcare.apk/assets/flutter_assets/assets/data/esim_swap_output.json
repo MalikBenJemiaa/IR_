@@ -1,0 +1,18 @@
+{
+  "id": "bb560000-56af-0050-7716-08dc6b59d926",
+  "msisdn": "99090374",
+  "activationCode": "LPA:1$sm-v4-072-am-gtm.pr.go-esim.com$825532ED74B518A74E854F97DF659C58",
+  "serialNumber": "8921602080620085095F",
+  "pin": "0000",
+  "puk": "35353425",
+  "activationDate": "2024-10-15T12:54:27.7282577+01:00",
+  "status": "2",
+  "account": "hamadigtx@gmail.com",
+  "custCode": "2.83.00.00.102624",
+  "contractId": "6834202",
+  "ncin": "08383015",
+  "qrCodeName": "qr892105020862008509.png",
+  "barcode": null,
+  "createdOn": null,
+  "lastModifiedOn": null
+}

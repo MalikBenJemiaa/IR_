@@ -1,0 +1,33 @@
+{
+  "outCode": "121",
+  "outMessage": "Bienvenue sur Waffi ! Nous sommes ravis de vous informer que vous êtes éligible à notre service. Pour en profiter pleinement, veuillez sélectionner et acheter une offre parmi celles proposées ci-dessous.",
+  "offres": [
+    {
+      "packageIdFf": "10",
+      "name": "2Go Internet Mobile + 60 minutes offertes",
+      "expiry": "indéfini",
+      "basePrice": 10000,
+      "balancePrice": 10000,
+      "bankPrice": 0,
+      "type": "Mixte"
+    },
+    {
+      "packageIdFf": "20",
+      "name": "7Go Internet Mobile + 80 minutes offertes",
+      "expiry": "indéfini",
+      "basePrice": 20000,
+      "balancePrice": 20000,
+      "bankPrice": 0,
+      "type": "Mixte"
+    },
+    {
+      "packageIdFf": "30",
+      "name": "25Go Internet Mobile + 100 minutes offertes",
+      "expiry": "indéfini",
+      "basePrice": 30000,
+      "balancePrice": 30000,
+      "bankPrice": 0,
+      "type": "Mixte"
+    }
+  ]
+}

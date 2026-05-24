@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="61" height="66" viewBox="0 0 61 66">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_6953" data-name="Rectangle 6953" width="53" height="62" transform="translate(0 0)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <circle id="Ellipse_244" data-name="Ellipse 244" cx="26.5" cy="26.5" r="26.5" transform="translate(0 0)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_3094" data-name="Groupe 3094" transform="translate(-2472.825 523.957)">
+    <g id="Groupe_3081" data-name="Groupe 3081" transform="translate(2476.825 -519.957)">
+      <g id="Groupe_3082" data-name="Groupe 3082" transform="translate(0 0)">
+        <g id="Groupe_3081-2" data-name="Groupe 3081" transform="translate(0 0)" clip-path="url(#clip-path)">
+          <path id="Tracé_2434" data-name="Tracé 2434" d="M52.789,26.394A26.394,26.394,0,1,1,26.394,0,26.394,26.394,0,0,1,52.789,26.394" transform="translate(0.142 -0.065)" fill="#f6f6f7"/>
+        </g>
+      </g>
+      <g id="Groupe_3084" data-name="Groupe 3084" transform="translate(0 0)">
+        <g id="Groupe_3083" data-name="Groupe 3083" transform="translate(0 0)" clip-path="url(#clip-path-2)">
+          <path id="Tracé_2435" data-name="Tracé 2435" d="M919.3,721.49a9.247,9.247,0,0,0,9.237-9.237V710.3a9.237,9.237,0,1,0-18.474,0v1.955a9.247,9.247,0,0,0,9.237,9.237" transform="translate(-892.76 -687.91)" fill="#e1e2e3"/>
+          <path id="Tracé_2436" data-name="Tracé 2436" d="M577.533,1897.438H567.4a10.846,10.846,0,0,0-10.834,10.834v11.009a4.681,4.681,0,0,0,4.676,4.675h22.451a4.68,4.68,0,0,0,4.675-4.675v-11.009a10.846,10.846,0,0,0-10.834-10.834" transform="translate(-545.929 -1861.73)" fill="#e1e2e3"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

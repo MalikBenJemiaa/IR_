@@ -1,0 +1,103 @@
+{
+  "msisdn": "92640097",
+  "outCode": "0",
+  "outMessage": "Succès de l'exécution de l'opération",
+  "balances": [
+    {
+      "id": 0,
+      "name": "Solde",
+      "type": "Voice",
+      "value": 184.55,
+      "unit": "DT",
+      "expiryDate": "2025-04-26T00:00:00"
+    },
+    {
+      "id": 1,
+      "name": "Forfait Internet Mobile",
+      "type": "Data",
+      "value": 2149.201,
+      "unit": "Mo",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 9,
+      "name": "HadraNet Internet",
+      "type": "Data",
+      "value": 10.23,
+      "unit": "Mo",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 16,
+      "name": "HadraNet solde",
+      "type": "Voice",
+      "value": 10,
+      "unit": "DT",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 17,
+      "name": "HadraNet Appel",
+      "type": "Voice",
+      "value": 0.25,
+      "unit": "DT",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 18,
+      "name": "HadraNet Achat",
+      "type": "Data",
+      "value": 10,
+      "unit": "Mo",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 37,
+      "name": "JawekNet Data",
+      "type": "Data",
+      "value": 10.201,
+      "unit": "Mo",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 52,
+      "name": "JawekNet Appel",
+      "type": "Voice",
+      "value": 1.312,
+      "unit": "DT",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 44,
+      "name": "Bonus Gold internet",
+      "type": "Data",
+      "value": 10.201,
+      "unit": "Mo",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 10,
+      "name": "MMS/SMS",
+      "type": "Voice",
+      "value": 1.312,
+      "unit": "DT",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 12,
+      "name": "Internet Facebook",
+      "type": "Data",
+      "value": 10.201,
+      "unit": "Mo",
+      "expiryDate": "2024-07-20T00:00:00"
+    },
+    {
+      "id": 43,
+      "name": "Bonus Gold Voix",
+      "type": "Voice",
+      "value": 1.312,
+      "unit": "DT",
+      "expiryDate": "2024-07-20T00:00:00"
+    }
+  ]
+}

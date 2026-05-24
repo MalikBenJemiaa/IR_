@@ -1,0 +1,35 @@
+{
+  "themeName": "TT_Ocean",
+  "bellColor": "#FFFF00",
+  "customerServiceNumber": 1298,
+  "iconAsset": null,
+  "textColorSchemas": {
+    "primary": "#0077AE",
+    "secondary": "#000000",
+    "tertiary": "#FFFFFF",
+    "focused": "#0077AE",
+    "regular": "#1E1B18",
+    "highlighted": "#0077AE",
+    "light": "#7FCFE6",
+    "lightFocused": "#00D1F3"
+  },
+  "iconColorSchemas": {
+    "primary": "#000000",
+    "secondary": "#0077AE",
+    "tertiary": "#FFFFFF",
+    "focused": "#0077AE",
+    "light": "#7FCFE6",
+    "promo": "#00D1F3",
+    "favorite": "#FFD700"
+  },
+  "containerColorSchemas": {
+    "primary": "#00D1F3",
+    "secondary": "#0077AE",
+    "appBackground": "#F3FBFD",
+    "focused": "#FFFFFF",
+    "regular": "#0077AE",
+    "light": "#00B6D9",
+    "shadow": "#0077AE",
+    "border": "#7FCFE6"
+  }
+}

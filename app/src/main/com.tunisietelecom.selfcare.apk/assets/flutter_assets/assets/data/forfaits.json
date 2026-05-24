@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "promo": true,
+    "groupId": "25G"
+  },
+  {
+    "id": 2,
+    "promo": true,
+    "groupId": "55G"
+  },
+  {
+    "id": 3,
+    "promo": true,
+    "groupId": "1.1G"
+  },
+  {
+    "id": 4,
+    "promo": true,
+    "groupId": "2.2G"
+  },
+  {
+    "id": 7,
+    "promo": true,
+    "groupId": "75M"
+  },
+  {
+    "id": 8,
+    "promo": true,
+    "groupId": "750M"
+  },
+  {
+    "id": 9,
+    "promo": true,
+    "groupId": "100G"
+  },
+  {
+    "id": 10,
+    "promo": false,
+    "groupId": "200G"
+  },
+  {
+    "id": 13,
+    "promo": false,
+    "groupId": "110G"
+  },
+  {
+    "id": 14,
+    "promo": false,
+    "groupId": "60G"
+  },
+  {
+    "id": 6,
+    "promo": false,
+    "groupId": "220M"
+  },
+  {
+    "id": 15,
+    "promo": true,
+    "groupId": "27G"
+  },
+  {
+    "id": 16,
+    "promo": false,
+    "groupId": "4G"
+  }
+]

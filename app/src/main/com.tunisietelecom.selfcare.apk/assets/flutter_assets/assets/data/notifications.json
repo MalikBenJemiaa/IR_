@@ -1,0 +1,187 @@
+ [
+      {
+        "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "heading": "Welcome to the App!",
+        "content": "Thank you for signing up.",
+        "image": "https://example.com/welcome.png",
+        "seen": false,
+        "category": "WELCOME",
+        "createdAt": "2024-09-03T13:50:37.503Z",
+        "contentId": "welcome-content-001"
+      },
+      {
+        "id": "4fa85f64-5717-4562-b3fc-2c963f66afa7",
+        "heading": "New Voucher Received",
+        "content": "You have received a new voucher.",
+        "image": "https://example.com/voucher.png",
+        "seen": true,
+        "category": "CHILD_VOUCHER_RECEIVED",
+        "createdAt": "2024-09-02T11:23:14.103Z",
+        "contentId": "voucher-content-002"
+      },
+      {
+        "id": "5fa85f64-5717-4562-b3fc-2c963f66afa8",
+        "heading": "Event Reminder",
+        "content": "Don't forget your event tomorrow.",
+        "image": "https://example.com/event.png",
+        "seen": false,
+        "category": "EVENT_REMINDER",
+        "createdAt": "2024-08-30T09:45:00.103Z",
+        "contentId": "event-content-003"
+      },
+      {
+        "id": "6fa85f64-5717-4562-b3fc-2c963f66afa9",
+        "heading": "New Message",
+        "content": "You have a new message.",
+        "image": "https://example.com/message.png",
+        "seen": true,
+        "category": "NEW_MESSAGE",
+        "createdAt": "2024-09-01T10:15:25.503Z",
+        "contentId": "message-content-004"
+      },
+      {
+        "id": "7fa85f64-5717-4562-b3fc-2c963f66afaa",
+        "heading": "System Update",
+        "content": "A system update will occur tonight.",
+        "image": "https://example.com/update.png",
+        "seen": false,
+        "category": "SYSTEM_UPDATE",
+        "createdAt": "2024-09-03T07:30:15.201Z",
+        "contentId": "update-content-005"
+      },
+      {
+        "id": "8fa85f64-5717-4562-b3fc-2c963f66afab",
+        "heading": "Account Verification",
+        "content": "Your account has been verified successfully.",
+        "image": "https://example.com/verification.png",
+        "seen": true,
+        "category": "ACCOUNT_VERIFICATION",
+        "createdAt": "2024-08-29T15:00:10.503Z",
+        "contentId": "verification-content-006"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-2c963f66afac",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-08-31T14:25:33.000Z",
+        "contentId": "promotion-content-007"
+      },
+      {
+        "id": "10fa85f64-5717-4562-b3fc-2c963f66afad",
+        "heading": "Password Change",
+        "content": "Your password has been changed successfully.",
+        "image": "https://example.com/password-change.png",
+        "seen": true,
+        "category": "SECURITY",
+        "createdAt": "2024-09-03T17:45:59.999Z",
+        "contentId": "security-content-008"
+      },
+      {
+        "id": "11fa85f64-5717-4562-b3fc-2c963f66afae",
+        "heading": "Friend Request",
+        "content": "You have received a new friend request.",
+        "image": "https://example.com/friend-request.png",
+        "seen": false,
+        "category": "SOCIAL",
+        "createdAt": "2024-08-11T09:12:37.123Z",
+        "contentId": "social-content-009"
+      },
+      {
+        "id": "12fa85f64-5717-4562-b3fc-2c963f66afaf",
+        "heading": "Payment Received",
+        "content": "Your payment of $100 has been received.",
+        "image": "https://example.com/payment.png",
+        "seen": true,
+        "category": "FINANCE",
+        "createdAt": "2024-09-01T20:30:22.650Z",
+        "contentId": "finance-content-010"
+      },
+      {
+        "id": "13fa85f64-5717-4562-b3fc-83299328923814",
+        "heading": "Subscription Renewal",
+        "content": "Your subscription has been renewed for another year.",
+        "image": "https://example.com/subscription.png",
+        "seen": false,
+        "category": "SUBSCRIPTION",
+        "createdAt": "2024-08-28T12:45:18.325Z",
+        "contentId": "subscription-content-011"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-9238923892389",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-08-01T14:25:33.000Z",
+        "contentId": "promotion-content-007"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-19839133",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-08-03T14:25:33.000Z",
+        "contentId": "promotion-content-007"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-19839813",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-08-08T14:25:33.000Z",
+        "contentId": "promotion-content-007"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-3827387328",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-08-17T14:25:33.000Z",
+        "contentId": "promotion-content-007"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-3827387328",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-09-04T14:25:33.000Z",
+        "contentId": "promotion-content-007"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-3827387328",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-09-14T14:25:33.000Z",
+        "contentId": "promotion-content-007"
+      },
+      {
+        "id": "9fa85f64-5717-4562-b3fc-3827387328",
+        "heading": "Promotion Alert",
+        "content": "A new promotion is available for you!",
+        "image": "https://example.com/promotion.png",
+        "seen": false,
+        "category": "PROMOTION",
+        "createdAt": "2024-09-04T10:25:33.000Z",
+        "contentId": "promotion-content-007"
+      }
+
+
+
+    ]
+
+  

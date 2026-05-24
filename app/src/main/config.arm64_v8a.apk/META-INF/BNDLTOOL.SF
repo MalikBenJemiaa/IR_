@@ -1,0 +1,47 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: qFTZUmovofcSXmD4kXSaBxy11wY=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: g73KMlqAhxxHkvHOo9stYrn71qQ=
+
+Name: lib/arm64-v8a/libapp.so
+SHA1-Digest: mYIbvzRc98LZVbAqNgUWMX5QVIw=
+
+Name: lib/arm64-v8a/libbarhopper_v3.so
+SHA1-Digest: gAoLm5xUQ6Blz4GSY+HtOCLqobI=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA1-Digest: 4jgWSRNRXWvx7Gvkg2p3B6BHwN0=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: 2QroeYLrBWw5bbYB9vLjZMnYZKg=
+
+Name: lib/arm64-v8a/libflutter.so
+SHA1-Digest: BPrkjT7kXZMVXrEYbYsANJVjBzY=
+
+Name: lib/arm64-v8a/libimage_processing_util_jni.so
+SHA1-Digest: 9HDjyPNHOn0wFqrA/L2lu6lDb5A=
+
+Name: lib/arm64-v8a/libjniPdfium.so
+SHA1-Digest: ShOnHXPYlzDMRAgyjcpAxmJmUpg=
+
+Name: lib/arm64-v8a/libmlkit_google_ocr_pipeline.so
+SHA1-Digest: M2jCLSR2ezeSZm/LF73BWGSLgaQ=
+
+Name: lib/arm64-v8a/libmodft2.so
+SHA1-Digest: /H+/k5JldVfVCNDwsVmjDD2DkCg=
+
+Name: lib/arm64-v8a/libmodpdfium.so
+SHA1-Digest: jp8YM9xnxIcG+52D1vavuFR1nrQ=
+
+Name: lib/arm64-v8a/libmodpng.so
+SHA1-Digest: +rQ5/9lFzt3g8mbPtQufdyJDvtc=
+
+Name: lib/arm64-v8a/libscannative.so
+SHA1-Digest: zc4TWpoCb+eaOVD9fa2ACCoqaXI=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+

@@ -1,0 +1,566 @@
+{
+   "code": "200",
+   "message": "Opération réussie",
+   "bills": [
+      {
+         "identifier": "73295228",
+         "billsList": [
+            {
+               "billNo": "2025056100000158",
+               "amount": {
+                  "unit": "DT",
+                  "value": 13.265
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 13.265
+               },
+               "billCreationDate": "2025-05-01T00:00:00+00:00",
+               "paymentDueDate": "2025-06-01T00:00:00",
+               "stateCode": 0,
+               "state": "Paid",
+               "appliedPayments": [
+                  {
+                     "id": "160216007",
+                     "date": "2025-10-01T10:26:19",
+                     "paymentMethodCode": 10,
+                     "amount": 13.265,
+                     "paymentMethod": "Paiement par MOB/IVR"
+                  }
+               ]
+            },
+            {
+               "billNo": "2025056100000157",
+               "amount": {
+                  "unit": "DT",
+                  "value": 12.87
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 12.87
+               },
+               "billCreationDate": "2025-05-01T00:00:00+00:00",
+               "paymentDueDate": "2025-05-01T00:00:00",
+               "stateCode": 0,
+               "state": "Paid",
+               "appliedPayments": [
+                  {
+                     "id": "160215731",
+                     "date": "2025-09-11T15:08:06",
+                     "paymentMethodCode": 10,
+                     "amount": 10,
+                     "paymentMethod": "Paiement par MOB/IVR"
+                  },
+                  {
+                     "id": "160216008",
+                     "date": "2025-10-01T10:26:19",
+                     "paymentMethodCode": 10,
+                     "amount": 2.87,
+                     "paymentMethod": "Paiement par MOB/IVR"
+                  }
+               ]
+            },
+            {
+               "billNo": "2023040002602010",
+               "amount": {
+                  "unit": "DT",
+                  "value": 37
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 37
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "billCreationDate": "2023-04-01T00:00:00+00:00",
+               "paymentDueDate": "2023-04-25T00:00:00",
+               "stateCode": 2,
+               "state": "Unpaid",
+               "appliedPayments": []
+            },
+            {
+               "billNo": "2023016000594448",
+               "amount": {
+                  "unit": "DT",
+                  "value": 37
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 37
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "billCreationDate": "2023-01-01T00:00:00+00:00",
+               "paymentDueDate": "2023-02-02T00:00:00",
+               "stateCode": 2,
+               "state": "Unpaid",
+               "appliedPayments": []
+            },
+            {
+               "billNo": "2022100006167133",
+               "amount": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "billCreationDate": "2022-10-01T00:00:00+00:00",
+               "paymentDueDate": "2022-10-28T00:00:00",
+               "stateCode": 0,
+               "state": "Paid",
+               "appliedPayments": [
+                  {
+                     "id": "160214016",
+                     "date": "2025-03-24T17:23:12",
+                     "paymentMethodCode": 10,
+                     "amount": 36.6,
+                     "paymentMethod": "Paiement par MOB/IVR"
+                  }
+               ]
+            },
+            {
+               "billNo": "2022070003978130",
+               "amount": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "billCreationDate": "2022-07-01T00:00:00+00:00",
+               "paymentDueDate": "2022-08-02T00:00:00",
+               "stateCode": 0,
+               "state": "Paid",
+               "appliedPayments": [
+                  {
+                     "id": "160213277",
+                     "date": "2024-10-30T15:42:47",
+                     "paymentMethodCode": 10,
+                     "amount": 36.6,
+                     "paymentMethod": "Paiement par MOB/IVR"
+                  }
+               ]
+            },
+            {
+               "billNo": "2022040001713926",
+               "amount": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "billCreationDate": "2022-04-01T00:00:00+00:00",
+               "paymentDueDate": "2022-05-05T00:00:00",
+               "stateCode": 0,
+               "state": "Paid",
+               "appliedPayments": [
+                  {
+                     "id": "160213407",
+                     "date": "2024-11-18T18:39:34",
+                     "paymentMethodCode": 10,
+                     "amount": 36.6,
+                     "paymentMethod": "Paiement par MOB/IVR"
+                  }
+               ]
+            },
+            {
+               "billNo": "2021123110457751",
+               "amount": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 36.6
+               },
+               "billCreationDate": "2021-12-01T00:00:00+00:00",
+               "paymentDueDate": "2022-02-01T00:00:00",
+               "stateCode": 0,
+               "state": "Paid",
+               "appliedPayments": [
+                  {
+                     "id": "160213404",
+                     "date": "2024-11-18T18:39:34",
+                     "paymentMethodCode": 10,
+                     "amount": 36.6,
+                     "paymentMethod": "Paiement par MOB/IVR"
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "identifier": "91150861",
+         "billsList": []
+      },
+      {
+         "identifier": "94262354",
+         "billsList": [
+            {
+               "billNo": "2025116100000767",
+               "amount": {
+                  "unit": "DT",
+                  "value": 461.845
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 461.845
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "billCreationDate": "2025-11-01T00:00:00+00:00",
+               "paymentDueDate": "2025-11-01T00:00:00",
+               "stateCode": 2,
+               "state": "Unpaid",
+               "appliedPayments": []
+            },
+            {
+               "billNo": "2025106100000766",
+               "amount": {
+                  "unit": "DT",
+                  "value": 461.845
+               },
+               "amountDue": {
+                  "unit": "DT",
+                  "value": 461.845
+               },
+               "amountPaid": {
+                  "unit": "DT",
+                  "value": 0
+               },
+               "billCreationDate": "2025-10-01T00:00:00+00:00",
+               "paymentDueDate": "2025-10-01T00:00:00",
+               "stateCode": 2,
+               "state": "Unpaid",
+               "appliedPayments": []
+            }
+         ]
+      }
+   ],
+   "authBillsList": [
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2025056100000158",
+         "amount": {
+            "unit": "DT",
+            "value": 13.265
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 0
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 13.265
+         },
+         "billCreationDate": "2025-05-01T00:00:00+00:00",
+         "paymentDueDate": "2025-06-01T00:00:00",
+         "stateCode": 0,
+         "state": "Paid",
+         "appliedPayments": [
+            {
+               "id": "160216007",
+               "date": "2025-10-01T10:26:19",
+               "paymentMethodCode": 10,
+               "amount": 13.265,
+               "paymentMethod": "Paiement par MOB/IVR"
+            }
+         ]
+      },
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2025056100000157",
+         "amount": {
+            "unit": "DT",
+            "value": 12.87
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 0
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 12.87
+         },
+         "billCreationDate": "2025-05-01T00:00:00+00:00",
+         "paymentDueDate": "2025-05-01T00:00:00",
+         "stateCode": 0,
+         "state": "Paid",
+         "appliedPayments": [
+            {
+               "id": "160215731",
+               "date": "2025-09-11T15:08:06",
+               "paymentMethodCode": 10,
+               "amount": 10,
+               "paymentMethod": "Paiement par MOB/IVR"
+            },
+            {
+               "id": "160216008",
+               "date": "2025-10-01T10:26:19",
+               "paymentMethodCode": 10,
+               "amount": 2.87,
+               "paymentMethod": "Paiement par MOB/IVR"
+            }
+         ]
+      },
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2023040002602010",
+         "amount": {
+            "unit": "DT",
+            "value": 37
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 37
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 0
+         },
+         "billCreationDate": "2023-04-01T00:00:00+00:00",
+         "paymentDueDate": "2023-04-25T00:00:00",
+         "stateCode": 2,
+         "state": "Unpaid",
+         "appliedPayments": []
+      },
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2023016000594448",
+         "amount": {
+            "unit": "DT",
+            "value": 37
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 37
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 0
+         },
+         "billCreationDate": "2023-01-01T00:00:00+00:00",
+         "paymentDueDate": "2023-02-02T00:00:00",
+         "stateCode": 2,
+         "state": "Unpaid",
+         "appliedPayments": []
+      },
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2022100006167133",
+         "amount": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 0
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "billCreationDate": "2022-10-01T00:00:00+00:00",
+         "paymentDueDate": "2022-10-28T00:00:00",
+         "stateCode": 0,
+         "state": "Paid",
+         "appliedPayments": [
+            {
+               "id": "160214016",
+               "date": "2025-03-24T17:23:12",
+               "paymentMethodCode": 10,
+               "amount": 36.6,
+               "paymentMethod": "Paiement par MOB/IVR"
+            }
+         ]
+      },
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2022070003978130",
+         "amount": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 0
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "billCreationDate": "2022-07-01T00:00:00+00:00",
+         "paymentDueDate": "2022-08-02T00:00:00",
+         "stateCode": 0,
+         "state": "Paid",
+         "appliedPayments": [
+            {
+               "id": "160213277",
+               "date": "2024-10-30T15:42:47",
+               "paymentMethodCode": 10,
+               "amount": 36.6,
+               "paymentMethod": "Paiement par MOB/IVR"
+            }
+         ]
+      },
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2022040001713926",
+         "amount": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 0
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "billCreationDate": "2022-04-01T00:00:00+00:00",
+         "paymentDueDate": "2022-05-05T00:00:00",
+         "stateCode": 0,
+         "state": "Paid",
+         "appliedPayments": [
+            {
+               "id": "160213407",
+               "date": "2024-11-18T18:39:34",
+               "paymentMethodCode": 10,
+               "amount": 36.6,
+               "paymentMethod": "Paiement par MOB/IVR"
+            }
+         ]
+      },
+      {
+         "relatedPhoneNumbers": [
+            "73295228"
+         ],
+         "billNo": "2021123110457751",
+         "amount": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 0
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 36.6
+         },
+         "billCreationDate": "2021-12-01T00:00:00+00:00",
+         "paymentDueDate": "2022-02-01T00:00:00",
+         "stateCode": 0,
+         "state": "Paid",
+         "appliedPayments": [
+            {
+               "id": "160213404",
+               "date": "2024-11-18T18:39:34",
+               "paymentMethodCode": 10,
+               "amount": 36.6,
+               "paymentMethod": "Paiement par MOB/IVR"
+            }
+         ]
+      },
+      {
+         "relatedPhoneNumbers": [
+            "94262354",
+            "94262356",
+            "94262422"
+         ],
+         "billNo": "2025116100000767",
+         "amount": {
+            "unit": "DT",
+            "value": 461.845
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 461.845
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 0
+         },
+         "billCreationDate": "2025-11-01T00:00:00+00:00",
+         "paymentDueDate": "2025-11-01T00:00:00",
+         "stateCode": 2,
+         "state": "Unpaid",
+         "appliedPayments": []
+      },
+      {
+         "relatedPhoneNumbers": [
+            "94262354",
+            "94262356",
+            "94262422"
+         ],
+         "billNo": "2025106100000766",
+         "amount": {
+            "unit": "DT",
+            "value": 461.845
+         },
+         "amountDue": {
+            "unit": "DT",
+            "value": 461.845
+         },
+         "amountPaid": {
+            "unit": "DT",
+            "value": 0
+         },
+         "billCreationDate": "2025-10-01T00:00:00+00:00",
+         "paymentDueDate": "2025-10-01T00:00:00",
+         "stateCode": 2,
+         "state": "Unpaid",
+         "appliedPayments": []
+      }
+   ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10">
+  <g id="Groupe_2988" data-name="Groupe 2988" transform="translate(-328.375 -163.5)">
+    <path id="Tracé_2207" data-name="Tracé 2207" d="M12,7v3.367" transform="translate(321.375 159.25)" fill="none" stroke="#6e78f7" stroke-linecap="round" stroke-width="1"/>
+    <circle id="Ellipse_205" data-name="Ellipse 205" cx="0.5" cy="0.5" r="0.5" transform="translate(332.875 170.591)" fill="#6e78f7"/>
+    <path id="Tracé_2208" data-name="Tracé 2208" d="M11,6.5c0,2.121,0,3.182-.659,3.841S8.621,11,6.5,11s-3.182,0-3.841-.659S2,8.621,2,6.5s0-3.182.659-3.841S4.379,2,6.5,2s3.182,0,3.841.659A2.9,2.9,0,0,1,10.975,4.7" transform="translate(326.875 162)" fill="none" stroke="#6e78f7" stroke-linecap="round" stroke-width="1"/>
+  </g>
+</svg>

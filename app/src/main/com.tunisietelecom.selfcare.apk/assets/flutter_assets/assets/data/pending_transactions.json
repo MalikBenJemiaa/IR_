@@ -1,0 +1,16 @@
+{
+  "count": 1,
+  "payments": [
+    {
+      "sessionId": "8Ei2BnK5k2CsHqOe15jv",
+      "orderId": "1f82e609-9e71-4ee2-9a0c-dd98d6352234",
+      "source": "Bank",
+      "paymentDate": "2026-05-06T15:39:48.5382475",
+      "serviceCode": 40,
+      "amount": {
+        "value": 4.5,
+        "unit": "DT"
+      }
+    }
+  ]
+}

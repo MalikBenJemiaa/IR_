@@ -1,0 +1,51 @@
+package com.huawei.hms.network.embedded;
+
+/* JADX INFO: loaded from: classes4.dex */
+public class d0 {
+    public static final int A = 1;
+    public static final int B = 2;
+    public static final int C = 3;
+    public static final String D = "ping";
+    public static final String E = "pingStatus";
+    public static final String F = "mnc";
+    public static final String G = "domain";
+    public static final String H = "businessPing";
+    public static final String I = "wifi_signal_strength";
+    public static final String J = "mobile_signal_strength";
+    public static final String K = "networkChange";
+    public static final String L = "pingIntervalList";
+    public static final String M = "networkType";
+    public static final String N = "isSuccess";
+    public static final String O = "isActive";
+    public static final String P = "firstNetworkType";
+    public static final String Q = "continuePing";
+    public static final String R = "continueTimes";
+    public static final String S = "delayPing";
+    public static final String T = "delayTimes";
+    public static final String a = "init.model";
+    public static final String b = "domainRelation.model";
+    public static final String c = "event.model";
+    public static final String d = "ipsort.model";
+    public static final String e = "connecttimeout.model";
+    public static final String f = "ping.model";
+    public static final String g = "error_url";
+    public static final int h = 0;
+    public static final int i = 1;
+    public static final String j = "h2";
+    public static final String k = "http/1.1";
+    public static final int l = 8;
+    public static final int m = 18;
+    public static final String n = "0";
+    public static final String o = "1";
+    public static final String p = "2";
+    public static final String q = "3";
+    public static final String r = "2sModel";
+    public static final String s = "4sModel";
+    public static final String t = "failModel";
+    public static final int u = 0;
+    public static final int v = 1;
+    public static final int w = 1;
+    public static final int x = 2;
+    public static final int y = 0;
+    public static final int z = 1;
+}

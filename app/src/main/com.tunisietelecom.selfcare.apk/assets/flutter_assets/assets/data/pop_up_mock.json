@@ -1,0 +1,11 @@
+[
+  {
+    "id": 10,
+    "title": "Test  popup",
+    "description": "Test  popup",
+    "image": "https://mytt-mobilepp.tunisietelecom.tn/myTT/public/b2687902-7c39-4f01-ad5b-48cdb615c01e_image.png",
+    "textButton": "Confirmer",
+    "externalLink": null,
+    "pathTT": "menu_good_plan"
+  }
+]

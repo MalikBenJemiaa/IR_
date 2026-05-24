@@ -1,0 +1,31 @@
+{
+  "outCode": "100",
+  "outMessage": "member",
+  "group": {
+    "fixeMaster": "72500094",
+    "mobileMaster": "92764789",
+    "members": [
+      {
+        "msisdn": 90057428,
+        "dataThreshold": 1,
+        "dataConsumption": 0
+      },
+      {
+        "msisdn": 96488133,
+        "dataThreshold": -1,
+        "dataConsumption": -1
+      },
+      {
+        "msisdn": 98268404,
+        "dataThreshold": -1,
+        "dataConsumption": -1
+      },
+      {
+        "msisdn": 99725848,
+        "dataThreshold": -1,
+        "dataConsumption": -1
+      }
+    ]
+  },
+  "balance": []
+}

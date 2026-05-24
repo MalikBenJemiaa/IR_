@@ -1,0 +1,546 @@
+{
+  "name": "Forfait Internet",
+  "type": "Data",
+  "version": "1.0",
+  "introduction": null,
+  "hasPromotion": true,
+  "promotionStarts": "2024-02-15T00:00:00",
+  "promotionEnds": "2029-02-20T00:00:00",
+  "promotionMessage": "Achetez un Forfait Internet et bénéficiez jusqu'au 10% de remise",
+  "lastUpdate": "0001-01-01T00:00:00",
+  "allowedActions": [
+    "Buy"
+  ],
+  "eligibility": {
+    "productTypeEligibility": {
+      "prepaid": true,
+      "postpaid": false,
+      "hybrid": true
+    },
+    "marketEligibility": {
+      "gsm": true,
+      "data": true,
+      "fixe": false
+    },
+    "elgibileRatePlans": [],
+    "nonElgibileRatePlans": []
+  },
+  "productOffering": [
+    {
+      "id": "PrP_100G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "100Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "60 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 72,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 0,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 64.8,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_75G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "75Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "60 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 60,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 0,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 54,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_55G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "55Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "30 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 55,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 52.25,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 49.5,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_25G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "25Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "30 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 25,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 23.75,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 22.5,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_10G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "10Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "30 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 20,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 19,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 18,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_6G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "6Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "30 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 15,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 14.25,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 13.5,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_2.8G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "2.8Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "30 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 10,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 9.5,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 9,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_1.25G_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "1.25Go"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "30 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 5,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 4.75,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 4.5,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "FB_880M_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "880Mo"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "20 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 4,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 3.8,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 0,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_500M_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "500Mo"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "7 jours "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 2.3,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 2.185,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 0,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_220M_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "220Mo"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "24h "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 1,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 0.95,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 0,
+            "unit": "DT"
+          }
+        }
+      ]
+    },
+    {
+      "id": "PrP_75M_Mobile",
+      "productSpecCharacteristic": [
+        {
+          "name": "Product Offering Name",
+          "value": "75Mo"
+        },
+        {
+          "name": "Product Offering Expiry",
+          "value": "jusqu'à minuit "
+        },
+        {
+          "name": "Product Offering Type",
+          "value": "Data"
+        }
+      ],
+      "productOfferingPrice": [
+        {
+          "name": "Base Price",
+          "type": "BasePrice",
+          "unitOfMeasure": {
+            "amount": 0.35,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Balance Price",
+          "type": "BalanceDiscount",
+          "unitOfMeasure": {
+            "amount": 0.333,
+            "unit": "DT"
+          }
+        },
+        {
+          "name": "Bank Price",
+          "type": "BankDiscount",
+          "unitOfMeasure": {
+            "amount": 0,
+            "unit": "DT"
+          }
+        }
+      ]
+    }
+  ]
+}

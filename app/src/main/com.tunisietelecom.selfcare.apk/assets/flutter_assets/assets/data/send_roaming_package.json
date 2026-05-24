@@ -1,0 +1,14 @@
+{
+  "purchasedPass": "1.5Go",
+  "amount": 4.5,
+  "serviceCode": 40,
+  "title": "Reçu de paiement",
+  "response": "Opération de recharge effectuée avec succès",
+  "msisdn": "93210420",
+  "authorizationNumber": null,
+  "paymentDate": "2026-05-06T15:39:48.5382475",
+  "isSuccess": true,
+  "error": null,
+  "paymentMethod": "Carte bancaire",
+  "channel": 1
+}

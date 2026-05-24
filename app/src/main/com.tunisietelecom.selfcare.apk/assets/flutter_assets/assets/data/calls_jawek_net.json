@@ -1,0 +1,358 @@
+{
+  "jawekNetData": [
+    {
+      "index": 0,
+      "valueText": "0",
+      "discountPrice": 0,
+      "basePrice": 0,
+      "validity": 0,
+      "amount": 0
+    },
+    {
+      "index": 1,
+      "valueText": "15min/1j",
+      "discountPrice": 0,
+      "basePrice": 0.46,
+      "validity": 1,
+      "amount": 15
+    },
+    {
+      "index": 2,
+      "valueText": "30min/1j",
+      "discountPrice": 0,
+      "basePrice": 0.91,
+      "validity": 1,
+      "amount": 30
+    },
+    {
+      "index": 3,
+      "valueText": "45min/1j",
+      "discountPrice": 0,
+      "basePrice": 1.37,
+      "validity": 1,
+      "amount": 45
+    },
+    {
+      "index": 4,
+      "valueText": "1h/1j",
+      "discountPrice": 0,
+      "basePrice": 1.82,
+      "validity": 1,
+      "amount": 60
+    },
+    {
+      "index": 5,
+      "valueText": "2H 2min/2j",
+      "discountPrice": 1,
+      "basePrice": 1.39,
+      "validity": 2,
+      "amount": 122
+    },
+    {
+      "index": 6,
+      "valueText": "3H 3min/3j",
+      "discountPrice": 1.5,
+      "basePrice": 2.09,
+      "validity": 3,
+      "amount": 183
+    },
+    {
+      "index": 7,
+      "valueText": "4H 4min/4j",
+      "discountPrice": 1.95,
+      "basePrice": 2.79,
+      "validity": 4,
+      "amount": 244
+    },
+    {
+      "index": 8,
+      "valueText": "5H 5min/5j",
+      "discountPrice": 2.44,
+      "basePrice": 3.48,
+      "validity": 5,
+      "amount": 305
+    },
+    {
+      "index": 9,
+      "valueText": "6H 6min/6j",
+      "discountPrice": 2.93,
+      "basePrice": 4.18,
+      "validity": 6,
+      "amount": 366
+    },
+    {
+      "index": 10,
+      "valueText": "7H 7min/7j",
+      "discountPrice": 3.41,
+      "basePrice": 4.87,
+      "validity": 7,
+      "amount": 427
+    },
+    {
+      "index": 11,
+      "valueText": "8H 8min/8j",
+      "discountPrice": 3.9,
+      "basePrice": 5.57,
+      "validity": 8,
+      "amount": 488
+    },
+    {
+      "index": 12,
+      "valueText": "9H 9min/9j",
+      "discountPrice": 4.4,
+      "basePrice": 6.26,
+      "validity": 9,
+      "amount": 549
+    },
+    {
+      "index": 13,
+      "valueText": "10H 10min/10j",
+      "discountPrice": 4.9,
+      "basePrice": 6.96,
+      "validity": 10,
+      "amount": 610
+    },
+    {
+      "index": 14,
+      "valueText": "11H 11min/11j",
+      "discountPrice": 5.4,
+      "basePrice": 7.65,
+      "validity": 11,
+      "amount": 671
+    },
+    {
+      "index": 15,
+      "valueText": "12H 12min/12j",
+      "discountPrice": 5.85,
+      "basePrice": 8.35,
+      "validity": 12,
+      "amount": 732
+    },
+    {
+      "index": 16,
+      "valueText": "13H 13min/13j",
+      "discountPrice": 6.33,
+      "basePrice": 9.04,
+      "validity": 13,
+      "amount": 793
+    },
+    {
+      "index": 17,
+      "valueText": "14H 14min/14j",
+      "discountPrice": 6.82,
+      "basePrice": 9.74,
+      "validity": 14,
+      "amount": 854
+    },
+    {
+      "index": 18,
+      "valueText": "15H 15min/15j",
+      "discountPrice": 6.09,
+      "basePrice": 8.7,
+      "validity": 15,
+      "amount": 915
+    },
+    {
+      "index": 19,
+      "valueText": "16H 16min/16j",
+      "discountPrice": 6.49,
+      "basePrice": 9.28,
+      "validity": 16,
+      "amount": 976
+    },
+    {
+      "index": 20,
+      "valueText": "17H 17min/17j",
+      "discountPrice": 6.9,
+      "basePrice": 9.85,
+      "validity": 17,
+      "amount": 1037
+    },
+    {
+      "index": 21,
+      "valueText": "18H 18min/18j",
+      "discountPrice": 7.3,
+      "basePrice": 10.44,
+      "validity": 18,
+      "amount": 1098
+    },
+    {
+      "index": 22,
+      "valueText": "19H 19min/19j",
+      "discountPrice": 7.71,
+      "basePrice": 11.01,
+      "validity": 19,
+      "amount": 1159
+    },
+    {
+      "index": 23,
+      "valueText": "20H 20min/20j",
+      "discountPrice": 8.11,
+      "basePrice": 11.59,
+      "validity": 20,
+      "amount": 1220
+    },
+    {
+      "index": 24,
+      "valueText": "21H 21min/21j",
+      "discountPrice": 8.52,
+      "basePrice": 12.17,
+      "validity": 21,
+      "amount": 1281
+    },
+    {
+      "index": 25,
+      "valueText": "22H 22min/22j",
+      "discountPrice": 8.92,
+      "basePrice": 12.75,
+      "validity": 22,
+      "amount": 1342
+    },
+    {
+      "index": 26,
+      "valueText": "23H 23min/23j",
+      "discountPrice": 9.33,
+      "basePrice": 13.33,
+      "validity": 23,
+      "amount": 1403
+    },
+    {
+      "index": 27,
+      "valueText": "24H 24min/24j",
+      "discountPrice": 9.74,
+      "basePrice": 13.91,
+      "validity": 24,
+      "amount": 1464
+    },
+    {
+      "index": 28,
+      "valueText": "25H 25min/25j",
+      "discountPrice": 10.14,
+      "basePrice": 14.49,
+      "validity": 25,
+      "amount": 1525
+    },
+    {
+      "index": 29,
+      "valueText": "26H 26min/26j",
+      "discountPrice": 10.55,
+      "basePrice": 15.07,
+      "validity": 26,
+      "amount": 1586
+    },
+    {
+      "index": 30,
+      "valueText": "27H 27min/27j",
+      "discountPrice": 10.95,
+      "basePrice": 15.65,
+      "validity": 27,
+      "amount": 1647
+    },
+    {
+      "index": 31,
+      "valueText": "28H 28min/28j",
+      "discountPrice": 11.36,
+      "basePrice": 16.23,
+      "validity": 28,
+      "amount": 1708
+    },
+    {
+      "index": 32,
+      "valueText": "29H 29min/29j",
+      "discountPrice": 11.77,
+      "basePrice": 16.81,
+      "validity": 29,
+      "amount": 1769
+    },
+    {
+      "index": 33,
+      "valueText": "30H 30min/30j",
+      "discountPrice": 12.17,
+      "basePrice": 17.39,
+      "validity": 30,
+      "amount": 1830
+    },
+    {
+      "index": 34,
+      "valueText": "31H 31min/31j",
+      "discountPrice": 12.58,
+      "basePrice": 17.97,
+      "validity": 31,
+      "amount": 1891
+    },
+    {
+      "index": 35,
+      "valueText": "32H 32min/32j",
+      "discountPrice": 12.98,
+      "basePrice": 18.55,
+      "validity": 32,
+      "amount": 1952
+    },
+    {
+      "index": 36,
+      "valueText": "33H 33min/33j",
+      "discountPrice": 13.39,
+      "basePrice": 19.13,
+      "validity": 33,
+      "amount": 2013
+    },
+    {
+      "index": 37,
+      "valueText": "34H 34min/34j",
+      "discountPrice": 13.8,
+      "basePrice": 19.7,
+      "validity": 34,
+      "amount": 2074
+    },
+    {
+      "index": 38,
+      "valueText": "35H 35min/35j",
+      "discountPrice": 14.2,
+      "basePrice": 20.29,
+      "validity": 35,
+      "amount": 2135
+    },
+    {
+      "index": 39,
+      "valueText": "36H 36min/36j",
+      "discountPrice": 14.6,
+      "basePrice": 20.87,
+      "validity": 36,
+      "amount": 2196
+    },
+    {
+      "index": 40,
+      "valueText": "37H 37min/37j",
+      "discountPrice": 15.01,
+      "basePrice": 21.45,
+      "validity": 37,
+      "amount": 2257
+    },
+    {
+      "index": 41,
+      "valueText": "38H 38min/38j",
+      "discountPrice": 15.42,
+      "basePrice": 22.02,
+      "validity": 38,
+      "amount": 2318
+    },
+    {
+      "index": 42,
+      "valueText": "39H 39min/39j",
+      "discountPrice": 15.82,
+      "basePrice": 22.6,
+      "validity": 39,
+      "amount": 2379
+    },
+    {
+      "index": 43,
+      "valueText": "40H 40min/40j",
+      "discountPrice": 16.23,
+      "basePrice": 23.18,
+      "validity": 40,
+      "amount": 2440
+    }
+  ],
+  "isPromo": true,
+  "jawekNetRemise": 30
+}
